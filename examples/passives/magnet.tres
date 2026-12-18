@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ExamplePassive" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/scripts/example_passive.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Magnet"
+max_level = 3
+bonus = 0.25
+bonus_per_level = 0.25
+cost = 60
+cost_growth = 2.0
