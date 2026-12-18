@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ExampleWeapon" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/scripts/example_weapon.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Axe"
+max_level = 8
+damage = Array[float]([20.0, 24.0, 28.0, 33.0, 38.0, 44.0, 50.0, 60.0])
+cooldown = Array[float]([1.8, 1.8, 1.7, 1.7, 1.6, 1.6, 1.5, 1.3])
+count = Array[int]([1, 1, 1, 1, 2, 2, 2, 2])
+area = Array[float]([1.2, 1.2, 1.3, 1.3, 1.4, 1.5, 1.6, 1.8])
+pierce = 2

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ExampleWeapon" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/scripts/example_weapon.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Magic Bolt"
+max_level = 8
+damage = Array[float]([8.0, 9.0, 11.0, 13.0, 15.0, 18.0, 21.0, 25.0])
+cooldown = Array[float]([1.0, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.6])
+count = Array[int]([1, 1, 2, 2, 2, 3, 3, 4])
+area = Array[float]([1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0])
+pierce = 1

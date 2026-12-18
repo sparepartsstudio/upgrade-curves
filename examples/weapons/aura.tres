@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ExampleWeapon" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/scripts/example_weapon.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Aura"
+max_level = 5
+damage = Array[float]([3.0, 4.0, 5.0, 6.0, 8.0])
+cooldown = Array[float]([0.5, 0.5, 0.45, 0.45, 0.4])
+count = Array[int]([1, 1, 1, 1, 1])
+area = Array[float]([1.0, 1.2, 1.4, 1.6, 2.0])
+pierce = 99

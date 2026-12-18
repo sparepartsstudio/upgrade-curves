@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ExampleWeapon" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/scripts/example_weapon.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Orbit"
+max_level = 6
+damage = Array[float]([6.0, 7.0, 8.0, 10.0, 12.0, 15.0])
+cooldown = Array[float]([3.0, 3.0, 2.8, 2.6, 2.4, 2.0])
+count = Array[int]([2, 2, 3, 3, 4, 5])
+area = Array[float]([1.0, 1.1, 1.2, 1.3, 1.4, 1.6])
+pierce = 99
