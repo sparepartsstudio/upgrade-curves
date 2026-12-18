@@ -1,0 +1,24 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="Upgrade Curves"
+config/description="Roguelite upgrade and stat editor for Godot 4: edit upgrade Resources as a table, see every level's values and graph them."
+config/version="1.0.0"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/upgrade_curves/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
